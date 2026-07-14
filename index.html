@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meghna Knit Composite Ltd. — Verified Bangladesh</title>
+<style>
+  :root{
+    --green:#1E7A4F; --green-d:#14563A; --mint:#DDF0E5; --mint-b:#E9F5EE;
+    --beige:#F1EEE7; --cream:#F0EDE5; --ink:#1C2420; --mute:#8A8F8A;
+    --blue:#3B5BA5; --line:#E5E9E6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--cream);color:var(--ink);line-height:1.45;}
+  .wrap{max-width:430px;margin:0 auto;min-height:100vh;background:#fff;
+        box-shadow:0 0 24px rgba(0,0,0,.06);}
+  .inner{padding:20px 18px 28px;}
+  .hide{display:none;}
+
+  /* header */
+  .brand{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--blue);}
+  .fhead{display:flex;align-items:center;gap:12px;margin-top:14px;}
+  .avatar{width:48px;height:48px;border-radius:11px;background:#DCE4F5;color:var(--blue);
+          display:flex;align-items:center;justify-content:center;font-weight:800;
+          font-family:Georgia,serif;font-size:17px;}
+  .fname{font-size:18px;font-weight:800;}
+  .floc{font-size:12.5px;color:var(--mute);}
+  .tier{display:inline-block;margin-top:10px;background:var(--mint);color:var(--green-d);
+        font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px;}
+  .scanned{margin-top:14px;background:var(--beige);border-radius:10px;padding:10px 14px;
+           font-size:12.5px;color:#6B6F6A;}
+  .scanned b{color:var(--ink);}
+
+  /* landing buttons */
+  .choose{margin-top:26px;}
+  .choose p{font-size:14px;color:var(--mute);text-align:center;margin-bottom:14px;}
+  .btn{display:block;width:100%;border:0;border-radius:14px;padding:18px 16px;margin-bottom:12px;
+       font-size:16px;font-weight:800;cursor:pointer;text-align:left;font-family:inherit;}
+  .btn small{display:block;font-weight:500;font-size:12.5px;margin-top:4px;opacity:.85;}
+  .btn-buyer{background:var(--green);color:#fff;}
+  .btn-comp{background:var(--mint);color:var(--green-d);}
+
+  /* sections */
+  .sec{margin-top:22px;}
+  .sec h3{font-size:11.5px;letter-spacing:.1em;color:var(--green);font-weight:800;}
+  .sec h3 span{font-weight:500;color:var(--mute);letter-spacing:0;text-transform:none;font-size:11px;margin-left:6px;}
+  .cred{display:flex;align-items:flex-start;gap:11px;background:var(--mint-b);
+        border-radius:11px;padding:13px 14px;margin-top:10px;}
+  .tick{flex:0 0 22px;height:22px;margin-top:1px;}
+  .cred b{font-size:14px;color:var(--green-d);display:block;}
+  .cred i{font-style:normal;font-size:12px;color:#5F7A6B;}
+  .cred a{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--green);
+          text-decoration:none;white-space:nowrap;padding-top:2px;}
+
+  .story{margin-top:10px;background:var(--mint-b);border-radius:12px;padding:16px;}
+  .story .who{display:flex;align-items:center;gap:12px;}
+  .pavatar{width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;
+           display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;}
+  .story .who b{font-size:14.5px;}
+  .story .who i{font-style:normal;display:block;font-size:12px;color:#5F7A6B;}
+  .story blockquote{margin-top:12px;font-size:14px;color:var(--ink);border-left:3px solid var(--green);
+                    padding-left:12px;}
+  .consent{margin-top:12px;font-size:11.5px;color:#6B6F6A;background:#fff;
+           border-radius:9px;padding:9px 12px;}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;}
+  .cell{background:var(--beige);border-radius:11px;padding:13px 8px;text-align:center;}
+  .cell b{font-size:17px;display:block;}
+  .cell span{font-size:11px;color:var(--mute);}
+
+  /* compliance table */
+  .dppnote{margin-top:10px;background:var(--mint);border-radius:10px;padding:11px 14px;
+           font-size:12.5px;color:var(--green-d);}
+  table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px;}
+  th{background:var(--green);color:#fff;text-align:left;padding:9px 12px;font-size:11px;
+     letter-spacing:.08em;}
+  td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;}
+  td:first-child{color:var(--mute);width:44%;font-size:12px;}
+  td:last-child{font-weight:600;}
+  .vtag{display:inline-block;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;
+        background:var(--mint);color:var(--green-d);margin-left:6px;}
+  .dtag{background:var(--beige);color:#8A8F8A;}
+
+  .back{display:inline-block;margin-bottom:14px;border:0;background:none;color:var(--green);
+        font-weight:800;font-size:13.5px;cursor:pointer;font-family:inherit;}
+  .foot{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);
+        font-size:11px;color:var(--mute);display:flex;justify-content:space-between;align-items:center;}
+  .foot .qr{color:var(--blue);font-weight:800;}
+  .demo{margin-top:8px;font-size:10.5px;color:#B9BDB9;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="inner">
+
+  <!-- ================= LANDING ================= -->
+  <div id="landing">
+    <div class="brand">VERIFIED BANGLADESH</div>
+    <div class="fhead">
+      <div class="avatar">MK</div>
+      <div>
+        <div class="fname">Meghna Knit Composite Ltd.</div>
+        <div class="floc">Gazipur, Bangladesh</div>
+      </div>
+    </div>
+    <span class="tier">Tier 2 · Verified Green</span>
+    <div class="scanned">You scanned: <b>Organic cotton polo · Style MK-2841</b><br>
+      Made at this factory · verified credentials attached</div>
+
+    <div class="choose">
+      <p>One code, two readers. Who's scanning?</p>
+      <button class="btn btn-buyer" onclick="show('buyer')">I'm a buyer
+        <small>See verified credentials and meet the people behind this garment</small></button>
+      <button class="btn btn-comp" onclick="show('comp')">I'm a compliance officer
+        <small>Structured data mapped to the EU Digital Product Passport</small></button>
+    </div>
+    <div class="demo">Demonstration profile — BAYLA Future Summit 2026 case concept</div>
+  </div>
+
+  <!-- ================= BUYER VIEW ================= -->
+  <div id="buyer" class="hide">
+    <button class="back" onclick="show('landing')">&#8592; Back</button>
+    <div class="brand">VERIFIED BANGLADESH · BUYER VIEW</div>
+    <div class="fhead">
+      <div class="avatar">MK</div>
+      <div>
+        <div class="fname">Meghna Knit Composite Ltd.</div>
+        <div class="floc">Gazipur, Bangladesh</div>
+      </div>
+    </div>
+    <span class="tier">Tier 2 · Verified Green</span>
+
+    <div class="sec">
+      <h3>INDEPENDENTLY VERIFIED <span>third-party issued · live from the registry</span></h3>
+      <div class="cred"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#1E7A4F"/><path d="M6 11.5l3.2 3.2L16 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><b>RSC — factory safety</b><i>Active · Meghna Unit 1 &amp; 2</i></div>
+        <a href="https://rsc-bd.org" target="_blank" rel="noopener">registry &#8599;</a></div>
+      <div class="cred"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#1E7A4F"/><path d="M6 11.5l3.2 3.2L16 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><b>LEED Gold — green building</b><i>USGBC certified, 2023</i></div>
+        <a href="https://www.usgbc.org/projects" target="_blank" rel="noopener">registry &#8599;</a></div>
+      <div class="cred"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#1E7A4F"/><path d="M6 11.5l3.2 3.2L16 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><b>GOTS — organic textiles</b><i>Certified · scope valid to 2026</i></div>
+        <a href="https://global-standard.org" target="_blank" rel="noopener">registry &#8599;</a></div>
+      <div class="cred"><svg class="tick" viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#1E7A4F"/><path d="M6 11.5l3.2 3.2L16 8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><b>amfori BSCI — social audit</b><i>Grade A · last audited 2025</i></div>
+        <a href="https://www.amfori.org" target="_blank" rel="noopener">registry &#8599;</a></div>
+    </div>
+
+    <div class="sec">
+      <h3>THE PEOPLE BEHIND THIS GARMENT</h3>
+      <div class="story">
+        <div class="who">
+          <div class="pavatar">R</div>
+          <div><b>Rahima Akter</b><i>Senior operator · Sewing line 4 · 9 years at Meghna</i></div>
+        </div>
+        <blockquote>"My line stitched the collar and sleeves of this polo. With my earnings I put
+        my daughter through college — she is studying to be a nurse. When you scan this, you meet us,
+        not just the label."</blockquote>
+        <div class="consent">Shared with Rahima's informed consent. She approved her own words and
+        may withdraw this story at any time. Workers are never paid or pressured to appear.</div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h3>FACTORY DECLARED <span>self-reported</span></h3>
+      <div class="grid">
+        <div class="cell"><b>42</b><span>Production lines</span></div>
+        <div class="cell"><b>1.2M</b><span>Pieces / month</span></div>
+        <div class="cell"><b>3,000</b><span>MOQ (pcs)</span></div>
+        <div class="cell"><b>45 days</b><span>Lead time</span></div>
+      </div>
+    </div>
+
+    <div class="foot"><span>verified-bangladesh.org/f/meghna-knit-composite</span><span class="qr">QR-verified</span></div>
+    <div class="demo">Demonstration profile — BAYLA Future Summit 2026 case concept</div>
+  </div>
+
+  <!-- ================= COMPLIANCE VIEW ================= -->
+  <div id="comp" class="hide">
+    <button class="back" onclick="show('landing')">&#8592; Back</button>
+    <div class="brand">VERIFIED BANGLADESH · COMPLIANCE VIEW</div>
+    <div class="fhead">
+      <div class="avatar">MK</div>
+      <div>
+        <div class="fname">Meghna Knit Composite Ltd.</div>
+        <div class="floc">Gazipur, Bangladesh · Facility ID MiB-GZ-0417</div>
+      </div>
+    </div>
+    <span class="tier">Tier 2 · Verified Green</span>
+    <div class="dppnote"><b>Digital Product Passport — preview.</b> Fields mapped to the EU
+      ESPR / JRC textile specification (49 data points). Delegated act pending; structure is
+      compliance-ready today.</div>
+
+    <div class="sec">
+      <table>
+        <tr><th colspan="2">PRODUCT IDENTIFICATION</th></tr>
+        <tr><td>Product</td><td>Organic cotton polo</td></tr>
+        <tr><td>Style / batch</td><td>MK-2841 · Batch 26-B114</td></tr>
+        <tr><td>Unique product identifier</td><td>VB-MK-2841-26B114</td></tr>
+        <tr><th colspan="2">MATERIALS &amp; COMPOSITION</th></tr>
+        <tr><td>Fibre composition</td><td>100% organic cotton <span class="vtag">GOTS</span></td></tr>
+        <tr><td>Certification scope</td><td>GOTS · valid to 2026 <span class="vtag">verified</span></td></tr>
+        <tr><th colspan="2">MANUFACTURING</th></tr>
+        <tr><td>Facility</td><td>Meghna Knit Composite Ltd., Gazipur, Bangladesh</td></tr>
+        <tr><td>Facility identifier</td><td>MiB-GZ-0417 (BRAC University census) <span class="vtag">verified</span></td></tr>
+        <tr><td>Structural / fire / electrical safety</td><td>RSC — Active <span class="vtag">verified</span></td></tr>
+        <tr><td>Social audit</td><td>amfori BSCI — Grade A, 2025 <span class="vtag">verified</span></td></tr>
+        <tr><th colspan="2">ENVIRONMENT</th></tr>
+        <tr><td>Facility environmental rating</td><td>LEED Gold (USGBC, 2023) <span class="vtag">verified</span></td></tr>
+        <tr><td>Production energy</td><td>Partial rooftop solar <span class="vtag dtag">declared</span></td></tr>
+        <tr><th colspan="2">CIRCULARITY &amp; CARE</th></tr>
+        <tr><td>Care instructions</td><td>Machine wash cold · line dry</td></tr>
+        <tr><td>Recyclability</td><td>Mono-material · fibre-recyclable <span class="vtag dtag">declared</span></td></tr>
+      </table>
+    </div>
+
+    <div class="foot"><span>verified-bangladesh.org/f/meghna-knit-composite</span><span class="qr">DPP-ready</span></div>
+    <div class="demo">Demonstration profile — BAYLA Future Summit 2026 case concept</div>
+  </div>
+
+</div></div>
+<script>
+function show(id){
+  ['landing','buyer','comp'].forEach(function(v){
+    document.getElementById(v).className = (v===id) ? '' : 'hide';
+  });
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
